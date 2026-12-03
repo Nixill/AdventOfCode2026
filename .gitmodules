@@ -1,0 +1,12 @@
+[submodule "Python-Nixill"]
+	path = Python-Nixill
+	url = git@github.com:Nixill/Python-Nixill.git
+[submodule "AdventOfCodeRunner"]
+	path = AdventOfCodeRunner
+	url = git@github.com:Nixill/AdventOfCodeRunner.git
+[submodule "data"]
+	path = data
+	url = git@github.com:Nixill/AoC2026Data
+[submodule "nixill"]
+	path = nixill
+	url = git@github.com:Nixill/Python-Nixill
