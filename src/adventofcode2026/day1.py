@@ -10,10 +10,11 @@ class Day1(dayrunner.DayCode):
     numbers_sorted = sorted(numbers.items(), key=lambda i: i[1], reverse=True)
 
     part_1_answer = reduce(operator.mul, (i[0] for i in numbers_sorted[:3]))
+    part_2_answer = reduce(operator.mul, (i[0] for i in numbers_sorted[3:]))
 
     return dayrunner.RunResult(
       part_1_answer=part_1_answer,
-      part_2_answer=None,
+      part_2_answer=part_2_answer,
     )
 
 if __name__ == '__main__':
