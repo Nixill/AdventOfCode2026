@@ -34,6 +34,8 @@ class Day2(dayrunner.DayCode):
         pos2b += mover
         dist2 += mover
 
+    print(f"Other part 2 guesses: A: {pos2a} / B: {pos2b}")
+
     return dayrunner.RunResult(
       part_1_answer=pos1,
       part_2_answer=dist2,
