@@ -14,6 +14,7 @@ class Day2(dayrunner.DayCode):
     for s in self.input.all_remaining_content():
       nxt = PATH[s]
       mover = ((nxt - last) % 6) or 6
+      last = nxt
       pos1 += mover
 
       # Guessing time!
