@@ -69,11 +69,11 @@ class Day3(dayrunner.DayCode):
   ortho_square_count: int
 
   def __init__(self, input: dayrunner.InputFile):
-    super().__init__(input)
     self.corners = set()
     self.squares = set()
     self.square_count = 0
     self.ortho_square_count = 0
+    super().__init__(input)
 
   def run(self) -> dayrunner.RunResult:
     for y, ly in enumerate(self.input.all_lines()):
