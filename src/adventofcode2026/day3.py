@@ -62,11 +62,18 @@ class D3Square(NamedTuple):
         return D3Square(self.p2, self.p3)
 
 class Day3(dayrunner.DayCode):
-  corners = set[ICoord]()
-  squares = set[D3Square]()
+  corners: set[ICoord]
+  squares: set[D3Square]
 
-  square_count = 0
-  ortho_square_count = 0
+  square_count: int
+  ortho_square_count: int
+
+  def __init__(self, input: dayrunner.InputFile):
+    super().__init__(input)
+    self.corners = set()
+    self.squares = set()
+    self.square_count = 0
+    self.ortho_square_count = 0
 
   def run(self) -> dayrunner.RunResult:
     for y, ly in enumerate(self.input.all_lines()):
