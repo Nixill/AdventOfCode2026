@@ -3,7 +3,7 @@ from typing import Generator, NamedTuple
 
 from adventofcoderunner import dayrunner
 
-class D3Square(NamedTuple):
+class D3OSquare(NamedTuple):
   """A square in the grid."""
   t: int
   """Top coordinate."""
@@ -32,7 +32,7 @@ class Day3(dayrunner.DayCode):
       part_2_answer=None,
     )
 
-def get_squares(grid: list[str]) -> Generator[D3Square]:
+def get_squares(grid: list[str]) -> Generator[D3OSquare]:
   height = len(grid)
 
   for t in range(height - 1):
@@ -58,7 +58,7 @@ def get_squares(grid: list[str]) -> Generator[D3Square]:
           grid[b][l] == '#',
           grid[b][r] == '#',
         ]):
-          yield D3Square(t, b, s)
+          yield D3OSquare(t, b, s)
 
 
 if __name__ == '__main__':
